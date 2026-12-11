@@ -1,0 +1,17 @@
+[general]
+name=QGIS CAD Suite
+description=Suite CAO complète pour QGIS avec interface AutoCAD-like, dessin et édition avancés, interopérabilité CAD↔GIS et export PDF
+version=0.1.0
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.99
+author=Mohamed Wael JOUINI
+email=mohamed.wael.jouini@gmail.com
+category=Vector
+tags=cad, autocad, drafting, dwg, dxf, geopackage, postgis, pdf
+about=Plugin QGIS full-CAD conçu comme une suite professionnelle de dessin et d'édition, offrant des commandes AutoCAD-like, des cotes et hachures, une interopérabilité DWG/DXF↔GeoPackage/PostGIS↔PDF, une compatibilité QGIS 3.x / 4.x (Qt6) et une interface multilingue synchronisée sur la langue de QGIS.
+experimental=True
+deprecated=False
+repository=https://github.com/mwjouini/qgis-cad-suite
+homepage=https://github.com/mwjouini/qgis-cad-suite
+tracker=https://github.com/mwjouini/qgis-cad-suite/issues
+icon=icon.png

@@ -1,0 +1,33 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# QGIS scratch and profiles
+*.qgs~
+*.qgz~
+*.bak
+
+# IDE and OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+*.log
+*.db
+
+# Build artifacts and packaged releases
+*.zip
+releases/
+
+
+# Local test data cache (converted sample DWGs)
+.test_cache/
